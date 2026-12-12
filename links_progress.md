@@ -2,8 +2,7 @@
 
 Track your progress through the 10-week challenge. Use the **Solve** link to open each problem on LeetCode.
 
-## Week 1
-
+## Week 1 — Arrays, Strings, and Hashing
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Two Sum | Easy | [Solve](https://leetcode.com/problems/two-sum/) | [ ] |
@@ -16,8 +15,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Longest Consecutive Sequence | Medium | [Solve](https://leetcode.com/problems/longest-consecutive-sequence/) | [ ] |
 | 9 | First Missing Positive | Hard | [Solve](https://leetcode.com/problems/first-missing-positive/) | [ ] |
 | 10 | Substring With Concatenation Of All Words | Hard | [Solve](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | [ ] |
-## Week 2
-
+## Week 2 — Sorting, Searching, and Divide and Conquer
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Binary Search | Easy | [Solve](https://leetcode.com/problems/binary-search/) | [ ] |
@@ -30,8 +28,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Kth Largest Element In An Array | Medium | [Solve](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [ ] |
 | 9 | Median Of Two Sorted Arrays | Hard | [Solve](https://leetcode.com/problems/median-of-two-sorted-arrays/) | [ ] |
 | 10 | Count Of Smaller Numbers After Self | Hard | [Solve](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | [ ] |
-## Week 3
-
+## Week 3 — Linked Lists, Stacks, Queues, and Monotonic Structures
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Reverse Linked List | Easy | [Solve](https://leetcode.com/problems/reverse-linked-list/) | [ ] |
@@ -44,8 +41,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Evaluate Reverse Polish Notation | Medium | [Solve](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | [ ] |
 | 9 | Merge K Sorted Lists | Hard | [Solve](https://leetcode.com/problems/merge-k-sorted-lists/) | [ ] |
 | 10 | Largest Rectangle In Histogram | Hard | [Solve](https://leetcode.com/problems/largest-rectangle-in-histogram/) | [ ] |
-## Week 4
-
+## Week 4 — Trees, Binary Search Trees, and Tree Traversals
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Invert Binary Tree | Easy | [Solve](https://leetcode.com/problems/invert-binary-tree/) | [ ] |
@@ -58,8 +54,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Construct Binary Tree From Preorder And Inorder Traversal | Medium | [Solve](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | [ ] |
 | 9 | Binary Tree Maximum Path Sum | Hard | [Solve](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [ ] |
 | 10 | Serialize And Deserialize Binary Tree | Hard | [Solve](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [ ] |
-## Week 5
-
+## Week 5 — Greedy Algorithms and Interval Scheduling
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Assign Cookies | Easy | [Solve](https://leetcode.com/problems/assign-cookies/) | [ ] |
@@ -72,8 +67,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Non Overlapping Intervals | Medium | [Solve](https://leetcode.com/problems/non-overlapping-intervals/) | [ ] |
 | 9 | Candy | Hard | [Solve](https://leetcode.com/problems/candy/) | [ ] |
 | 10 | Minimum Number Of Taps To Open To Water A Garden | Hard | [Solve](https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/) | [ ] |
-## Week 6
-
+## Week 6 — Recursion and Backtracking
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Binary Watch | Easy | [Solve](https://leetcode.com/problems/binary-watch/) | [ ] |
@@ -86,8 +80,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Word Search | Medium | [Solve](https://leetcode.com/problems/word-search/) | [ ] |
 | 9 | N Queens | Hard | [Solve](https://leetcode.com/problems/n-queens/) | [ ] |
 | 10 | Sudoku Solver | Hard | [Solve](https://leetcode.com/problems/sudoku-solver/) | [ ] |
-## Week 7
-
+## Week 7 — Dynamic Programming I: 1D and Sequence DP
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/climbing-stairs/) | [ ] |
@@ -100,8 +93,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Decode Ways | Medium | [Solve](https://leetcode.com/problems/decode-ways/) | [ ] |
 | 9 | Regular Expression Matching | Hard | [Solve](https://leetcode.com/problems/regular-expression-matching/) | [ ] |
 | 10 | Burst Balloons | Hard | [Solve](https://leetcode.com/problems/burst-balloons/) | [ ] |
-## Week 8
-
+## Week 8 — Dynamic Programming II: Grid, Knapsack, and String DP
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Range Sum Query Immutable | Easy | [Solve](https://leetcode.com/problems/range-sum-query-immutable/) | [ ] |
@@ -114,8 +106,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Longest Common Subsequence | Medium | [Solve](https://leetcode.com/problems/longest-common-subsequence/) | [ ] |
 | 9 | Edit Distance | Hard | [Solve](https://leetcode.com/problems/edit-distance/) | [ ] |
 | 10 | Distinct Subsequences | Hard | [Solve](https://leetcode.com/problems/distinct-subsequences/) | [ ] |
-## Week 9
-
+## Week 9 — Graphs: BFS, DFS, Topological Sorting, and Shortest Paths
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Find If Path Exists In Graph | Easy | [Solve](https://leetcode.com/problems/find-if-path-exists-in-graph/) | [ ] |
@@ -128,8 +119,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 8 | Network Delay Time | Medium | [Solve](https://leetcode.com/problems/network-delay-time/) | [ ] |
 | 9 | Word Ladder | Hard | [Solve](https://leetcode.com/problems/word-ladder/) | [ ] |
 | 10 | Cheapest Flights Within K Stops | Hard | [Solve](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | [ ] |
-## Week 10
-
+## Week 10 — Union-Find, Minimum Spanning Trees, and Advanced Data Structures
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Find Center Of Star Graph | Easy | [Solve](https://leetcode.com/problems/find-center-of-star-graph/) | [ ] |
