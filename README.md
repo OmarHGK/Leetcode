@@ -83,7 +83,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 ## Week 7 — Dynamic Programming I: 1D and Sequence DP
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
-| 1 | Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/climbing-stairs/) | [ ] |
+| 1 | Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/climbing-stairs/) | [ Y ] |
 | 2 | Min Cost Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/min-cost-climbing-stairs/) | [ ] |
 | 3 | Pascals Triangle | Easy | [Solve](https://leetcode.com/problems/pascals-triangle/) | [ ] |
 | 4 | Fibonacci Number | Easy | [Solve](https://leetcode.com/problems/fibonacci-number/) | [ ] |
