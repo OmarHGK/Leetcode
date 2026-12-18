@@ -9,7 +9,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 2 | Contains Duplicate | Easy | [Solve](https://leetcode.com/problems/contains-duplicate/) | [ Y ] |
 | 3 | Valid Anagram | Easy | [Solve](https://leetcode.com/problems/valid-anagram/) | [ Y ] |
 | 4 | Best Time To Buy And Sell Stock | Easy | [Solve](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [ Y ] |
-| 5 | Group Anagrams | Medium | [Solve](https://leetcode.com/problems/group-anagrams/) | [ Y ] |
+| 5 | Group Anagrams | Medium | [Solve](https://leetcode.com/problems/group-anagrams/) | [  ] |
 | 6 | Top K Frequent Elements | Medium | [Solve](https://leetcode.com/problems/top-k-frequent-elements/) | [ ] |
 | 7 | Product Of Array Except Self | Medium | [Solve](https://leetcode.com/problems/product-of-array-except-self/) | [ ] |
 | 8 | Longest Consecutive Sequence | Medium | [Solve](https://leetcode.com/problems/longest-consecutive-sequence/) | [ ] |
@@ -19,7 +19,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Binary Search | Easy | [Solve](https://leetcode.com/problems/binary-search/) | [ Y ] |
-| 2 | Search Insert Position | Easy | [Solve](https://leetcode.com/problems/search-insert-position/) | [ Y ] |
+| 2 | Search Insert Position | Easy | [Solve](https://leetcode.com/problems/search-insert-position/) | [  ] |
 | 3 | Merge Sorted Array | Easy | [Solve](https://leetcode.com/problems/merge-sorted-array/) | [ ] |
 | 4 | Squares Of A Sorted Array | Easy | [Solve](https://leetcode.com/problems/squares-of-a-sorted-array/) | [ ] |
 | 5 | Search In Rotated Sorted Array | Medium | [Solve](https://leetcode.com/problems/search-in-rotated-sorted-array/) | [ ] |
