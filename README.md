@@ -19,7 +19,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Binary Search | Easy | [Solve](https://leetcode.com/problems/binary-search/) | [ Y ] |
-| 2 | Search Insert Position | Easy | [Solve](https://leetcode.com/problems/search-insert-position/) | [  ] |
+| 2 | Search Insert Position | Easy | [Solve](https://leetcode.com/problems/search-insert-position/) | [ Y ] |
 | 3 | Merge Sorted Array | Easy | [Solve](https://leetcode.com/problems/merge-sorted-array/) | [ ] |
 | 4 | Squares Of A Sorted Array | Easy | [Solve](https://leetcode.com/problems/squares-of-a-sorted-array/) | [ ] |
 | 5 | Search In Rotated Sorted Array | Medium | [Solve](https://leetcode.com/problems/search-in-rotated-sorted-array/) | [ ] |
@@ -86,7 +86,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 1 | Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/climbing-stairs/) | [ Y ] |
 | 2 | Min Cost Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/min-cost-climbing-stairs/) | [ ] |
 | 3 | Pascals Triangle | Easy | [Solve](https://leetcode.com/problems/pascals-triangle/) | [ ] |
-| 4 | Fibonacci Number | Easy | [Solve](https://leetcode.com/problems/fibonacci-number/) | [ ] |
+| 4 | Fibonacci Number | Easy | [Solve](https://leetcode.com/problems/fibonacci-number/) | [ Y ] |
 | 5 | House Robber | Medium | [Solve](https://leetcode.com/problems/house-robber/) | [ ] |
 | 6 | Coin Change | Medium | [Solve](https://leetcode.com/problems/coin-change/) | [ ] |
 | 7 | Longest Increasing Subsequence | Medium | [Solve](https://leetcode.com/problems/longest-increasing-subsequence/) | [ ] |
