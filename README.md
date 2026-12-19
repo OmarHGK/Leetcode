@@ -124,8 +124,8 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 |---:|---|---|---|---|
 | 1 | Find Center Of Star Graph | Easy | [Solve](https://leetcode.com/problems/find-center-of-star-graph/) | [ ] |
 | 2 | Number Of 1 Bits | Easy | [Solve](https://leetcode.com/problems/number-of-1-bits/) | [ ] |
-| 3 | Missing Number | Easy | [Solve](https://leetcode.com/problems/missing-number/) | [ ] |
-| 4 | Single Number | Easy | [Solve](https://leetcode.com/problems/single-number/) | [ ] |
+| 3 | Missing Number | Easy | [Solve](https://leetcode.com/problems/missing-number/) | [ Y ] |
+| 4 | Single Number | Easy | [Solve](https://leetcode.com/problems/single-number/) | [ Y ] |
 | 5 | Redundant Connection | Medium | [Solve](https://leetcode.com/problems/redundant-connection/) | [ ] |
 | 6 | Min Cost To Connect All Points | Medium | [Solve](https://leetcode.com/problems/min-cost-to-connect-all-points/) | [ ] |
 | 7 | Implement Trie Prefix Tree | Medium | [Solve](https://leetcode.com/problems/implement-trie-prefix-tree/) | [ ] |
