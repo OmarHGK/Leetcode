@@ -57,7 +57,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 ## Week 5 — Greedy Algorithms and Interval Scheduling
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
-| 1 | Assign Cookies | Easy | [Solve](https://leetcode.com/problems/assign-cookies/) | [ ] |
+| 1 | Assign Cookies | Easy | [Solve](https://leetcode.com/problems/assign-cookies/) | [ Y ] |
 | 2 | Lemonade Change | Easy | [Solve](https://leetcode.com/problems/lemonade-change/) | [ ] |
 | 3 | Can Place Flowers | Easy | [Solve](https://leetcode.com/problems/can-place-flowers/) | [ ] |
 | 4 | Maximum Subarray | Easy | [Solve](https://leetcode.com/problems/maximum-subarray/) | [ ] |
