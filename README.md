@@ -84,7 +84,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/climbing-stairs/) | [ Y ] |
-| 2 | Min Cost Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/min-cost-climbing-stairs/) | [ ] |
+| 2 | Min Cost Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/min-cost-climbing-stairs/) | [ Y ] |
 | 3 | Pascals Triangle | Easy | [Solve](https://leetcode.com/problems/pascals-triangle/) | [ ] |
 | 4 | Fibonacci Number | Easy | [Solve](https://leetcode.com/problems/fibonacci-number/) | [ Y ] |
 | 5 | House Robber | Medium | [Solve](https://leetcode.com/problems/house-robber/) | [ ] |
