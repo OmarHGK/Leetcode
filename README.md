@@ -9,7 +9,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 2 | Contains Duplicate | Easy | [Solve](https://leetcode.com/problems/contains-duplicate/) | [ Y ] |
 | 3 | Valid Anagram | Easy | [Solve](https://leetcode.com/problems/valid-anagram/) | [ Y ] |
 | 4 | Best Time To Buy And Sell Stock | Easy | [Solve](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [ Y ] |
-| 5 | Group Anagrams | Medium | [Solve](https://leetcode.com/problems/group-anagrams/) | [  ] |
+| 5 | Group Anagrams | Medium | [Solve](https://leetcode.com/problems/group-anagrams/) | [ Y ] |
 | 6 | Top K Frequent Elements | Medium | [Solve](https://leetcode.com/problems/top-k-frequent-elements/) | [ ] |
 | 7 | Product Of Array Except Self | Medium | [Solve](https://leetcode.com/problems/product-of-array-except-self/) | [ ] |
 | 8 | Longest Consecutive Sequence | Medium | [Solve](https://leetcode.com/problems/longest-consecutive-sequence/) | [ ] |
@@ -58,7 +58,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
 | 1 | Assign Cookies | Easy | [Solve](https://leetcode.com/problems/assign-cookies/) | [ Y ] |
-| 2 | Lemonade Change | Easy | [Solve](https://leetcode.com/problems/lemonade-change/) | [ ] |
+| 2 | Lemonade Change | Easy | [Solve](https://leetcode.com/problems/lemonade-change/) | [ Y ] |
 | 3 | Can Place Flowers | Easy | [Solve](https://leetcode.com/problems/can-place-flowers/) | [ ] |
 | 4 | Maximum Subarray | Easy | [Solve](https://leetcode.com/problems/maximum-subarray/) | [ ] |
 | 5 | Jump Game | Medium | [Solve](https://leetcode.com/problems/jump-game/) | [ ] |
@@ -87,7 +87,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 | 2 | Min Cost Climbing Stairs | Easy | [Solve](https://leetcode.com/problems/min-cost-climbing-stairs/) | [ Y ] |
 | 3 | Pascals Triangle | Easy | [Solve](https://leetcode.com/problems/pascals-triangle/) | [ ] |
 | 4 | Fibonacci Number | Easy | [Solve](https://leetcode.com/problems/fibonacci-number/) | [ Y ] |
-| 5 | House Robber | Medium | [Solve](https://leetcode.com/problems/house-robber/) | [ ] |
+| 5 | House Robber | Medium | [Solve](https://leetcode.com/problems/house-robber/) | [ Y ] |
 | 6 | Coin Change | Medium | [Solve](https://leetcode.com/problems/coin-change/) | [ ] |
 | 7 | Longest Increasing Subsequence | Medium | [Solve](https://leetcode.com/problems/longest-increasing-subsequence/) | [ ] |
 | 8 | Decode Ways | Medium | [Solve](https://leetcode.com/problems/decode-ways/) | [ ] |
@@ -96,7 +96,7 @@ Track your progress through the 10-week challenge. Use the **Solve** link to ope
 ## Week 8 — Dynamic Programming II: Grid, Knapsack, and String DP
 | # | Problem | Difficulty | LeetCode | Status |
 |---:|---|---|---|---|
-| 1 | Range Sum Query Immutable | Easy | [Solve](https://leetcode.com/problems/range-sum-query-immutable/) | [ ] |
+| 1 | Range Sum Query Immutable | Easy | [Solve](https://leetcode.com/problems/range-sum-query-immutable/) | [ Y ] |
 | 2 | Maximum Subarray | Easy | [Solve](https://leetcode.com/problems/maximum-subarray/) | [ ] |
 | 3 | Best Time To Buy And Sell Stock | Easy | [Solve](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [ ] |
 | 4 | Unique Paths | Easy | [Solve](https://leetcode.com/problems/unique-paths/) | [ ] |
